@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>The Morning Brief</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("mb:theme")||"light"}catch(e){document.documentElement.dataset.theme="light"}</script>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#111827;--mute:#6b7280;--rule:#e5e7eb;--acc:#bb1919;--tint:#fdecec;--hov:#eceef2;--pill:#bb1919;--pillink:#fff;--band:#111827;--sh:0 1px 2px rgba(16,24,40,.05);--shh:0 8px 20px rgba(16,24,40,.10);color-scheme:light}
+[data-theme=dark]{--bg:#0d1117;--card:#161b22;--ink:#e6edf3;--mute:#8b949e;--rule:#262d36;--acc:#ff6b6b;--tint:#2a1618;--hov:#1f262e;--pill:#ff6b6b;--pillink:#190808;--band:#05080c;--sh:none;--shh:0 8px 20px rgba(0,0,0,.5);color-scheme:dark}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;transition:background-color .25s,color .25s}
+.w{max-width:1200px;margin:0 auto;padding:0 16px}
+.top{display:flex;align-items:center;gap:10px;padding:18px 0 12px}
+.brand{font:800 24px/1 Arial,sans-serif;letter-spacing:-.4px;margin-right:auto;display:flex;align-items:center;gap:8px}
+.brand b{background:var(--acc);color:#fff;width:30px;height:30px;border-radius:8px;display:grid;place-items:center;font-size:16px}
+input,button{font:inherit;color:inherit}
+input{border:1px solid var(--rule);background:var(--card);padding:9px 14px;width:min(320px,38vw);border-radius:999px;transition:border-color .2s,box-shadow .2s}
+input:focus{outline:0;border-color:var(--acc);box-shadow:0 0 0 3px var(--tint)}
+.btn{border:1px solid var(--rule);background:var(--card);padding:8px 14px;border-radius:999px;cursor:pointer;transition:background-color .2s,border-color .2s}
+.btn:hover{background:var(--hov)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;padding:2px 0 12px;font-size:13px;color:var(--mute)}
+.bar span{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:6px 12px;box-shadow:var(--sh)}.bar b{color:var(--ink)}
+nav{display:flex;gap:6px;overflow-x:auto;padding:4px 0 14px;scrollbar-width:none}nav::-webkit-scrollbar{display:none}
+nav button{border:0;background:none;padding:8px 16px;font-weight:600;color:var(--mute);cursor:pointer;white-space:nowrap;border-radius:999px;transition:background-color .2s,color .2s}
+nav button:hover{background:var(--hov);color:var(--ink)}
+nav button[aria-selected=true]{background:var(--pill);color:var(--pillink)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+a{color:inherit;text-decoration:none}a:hover{color:var(--acc)}
+.tag{display:inline-block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--acc);background:var(--tint);padding:3px 9px;border-radius:999px}
+.meta{font-size:12px;color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:12px;box-shadow:var(--sh);overflow:hidden;transition:transform .18s,box-shadow .18s,border-color .2s,background-color .25s}
+.card:hover{transform:translateY(-2px);box-shadow:var(--shh)}
+.bd{padding:14px 16px}
+.card h3{font:700 17px/1.3 Arial,sans-serif;margin:8px 0 6px}.card p{margin:0 0 10px;font-size:14px;color:var(--mute)}
+.th{margin:10px 10px 0;border-radius:8px;overflow:hidden;aspect-ratio:16/9}.th img{width:100%;height:100%;object-fit:cover;display:block}
+.ft2{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.star{border:0;background:none;cursor:pointer;font-size:18px;line-height:1;color:var(--mute);padding:4px 7px;border-radius:8px;transition:background-color .2s,color .2s}
+.star:hover{background:var(--hov)}.star[aria-pressed=true]{color:var(--acc)}
+.hero h3{font-size:28px;line-height:1.2}.hero p{font-size:15px}
+.row{display:block}.row p{display:none}.row h3{font-size:16px}
+.row.has-img{display:grid;grid-template-columns:1fr 120px;align-items:start}.row .th{margin:12px 12px 12px 0;aspect-ratio:4/3;order:2}
+.lay{display:grid;grid-template-columns:2fr 1fr;gap:16px;margin-top:14px}.lay>div{display:grid;gap:12px;align-content:start}
+.g3,.g4{display:grid;gap:16px;margin-top:16px}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.sec{font:700 18px Arial,sans-serif;margin:28px 0 0}
+.band{background:var(--band);color:#fff;border-radius:16px;margin:26px 0 10px;padding:18px}
+.band .sec{margin:0}.band .g4{margin-top:12px}
+.band .card{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.12);box-shadow:none;color:#fff}.band .card p,.band .meta,.band .star{color:#c3cad3}.band .tag{background:rgba(255,255,255,.12);color:#fff}
+.wid{background:var(--card);border:1px solid var(--rule);border-radius:12px;box-shadow:var(--sh);padding:14px 16px;margin-top:4px;display:grid;gap:10px;transition:background-color .25s}
+.bars{display:grid;gap:8px}.bar2{display:grid;grid-template-columns:150px 1fr 34px;gap:10px;align-items:center;font-size:13px}
+.bar2 i{display:block;height:8px;border-radius:99px;background:var(--acc);transition:width .4s}
+.chips span{display:inline-block;background:var(--hov);border-radius:999px;padding:2px 9px;margin:6px 6px 0 0;font-size:12px;color:var(--mute)}
+.wid a{font-weight:600;font-size:14px;color:var(--acc)}
+.state{padding:36px 0;color:var(--mute)}
+footer{margin-top:34px;padding:16px 0 44px;font-size:13px;color:var(--mute)}
+summary{cursor:pointer}.pill{background:var(--hov);padding:2px 9px;border-radius:999px;color:var(--ink)}.bad{color:var(--acc)}
+@media(max-width:900px){.g4,.g3{grid-template-columns:1fr 1fr}.lay{grid-template-columns:1fr}}
+@media(max-width:560px){.g3,.g4{grid-template-columns:1fr}.hero h3{font-size:22px}input{width:100%;order:3}.top{flex-wrap:wrap}.bar2{grid-template-columns:110px 1fr 30px}.band{padding:14px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.card:hover{transform:none}}
+</style></head><body><div class="w">
+<div class="top"><div class="brand"><b>M</b>The Morning Brief</div><input id="q" type="search" placeholder="Search stories, jobs, sources" aria-label="Search"><button class="btn" id="sv">Saved (<span id="sc">0</span>)</button><button class="btn" id="th" aria-label="Switch dark or light mode">Dark</button></div>
+<div class="bar" id="bar"></div>
+<nav id="tabs" role="tablist" aria-label="Sections"></nav>
+<main id="out"></main>
+<footer><details><summary>Feed status <span class="pill" id="fp">–</span></summary><div id="fb"></div></details><p id="ft"></p></footer>
+</div><script>
+const $=s=>document.querySelector(s),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const safe=u=>typeof u==="string"&&u.startsWith("https://")?u:null;
+const ls={get:(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set:(k,v)=>{try{localStorage.setItem(k,typeof v==="string"?v:JSON.stringify(v))}catch(e){}}};
+const TABS=[["melbourne","Melbourne"],["cambodia","Cambodia"],["asean","ASEAN"],["world","World"],["jobs","Geospatial Jobs"]];
+let data=null,q="",saved=ls.get("mb:saved",[]),cur=[...TABS.map(t=>t[0]),"saved"].includes(location.hash.slice(1))?location.hash.slice(1):"melbourne";
+const ago=i=>{if(!i)return"";const m=Math.round((Date.now()-new Date(i))/6e4);if(m<60)return Math.max(m,1)+" min ago";const h=Math.round(m/60);return h<48?h+" h ago":Math.round(h/24)+" days ago"};
+const isSaved=u=>saved.some(s=>s.url===u);
+function toggle(it,kind){saved=isSaved(it.url)?saved.filter(s=>s.url!==it.url):[{...it,kind},...saved];ls.set("mb:saved",saved);$("#sc").textContent=saved.length;render()}
+const match=it=>!q||[it.title,it.summary,it.source,it.org,it.location,it.tag,(it.tags||[]).join(" ")].join(" ").toLowerCase().includes(q);
+function star(it,kind){const b=el("button","star",isSaved(it.url)?"★":"☆");b.type="button";b.title=isSaved(it.url)?"Remove from saved":"Save for later";b.setAttribute("aria-label",b.title);b.setAttribute("aria-pressed",String(isSaved(it.url)));b.onclick=()=>toggle(it,kind);return b}
+function link(it){const a=el("a",null,it.title||"");if(safe(it.url)){a.href=it.url;a.target="_blank";a.rel="noopener noreferrer"}return a}
+function foot(t,it,kind){const f=el("div","ft2");f.append(el("span","meta",t),star(it,kind));return f}
+function addThumb(c,it,row){if(!safe(it.image))return;const p=new Image();p.alt="";p.referrerPolicy="no-referrer";p.onload=()=>{if(p.naturalWidth<2)return;const d=el("div","th");d.append(p);if(row){c.classList.add("has-img");c.append(d)}else c.prepend(d)};p.src=it.image}
+function card(it,cls){
+ if(it.kind==="Listing"||it.kind==="Demand news"||it.org)return job(it);
+ const c=el("article","card "+(cls||"")),t=el("div","bd"),h=el("h3");h.append(link(it));
+ t.append(el("span","tag",it.tag||"News"),h);if(it.summary)t.append(el("p",null,it.summary));
+ t.append(foot([it.source,ago(it.published)].filter(Boolean).join(" · "),it,"news"));c.append(t);addThumb(c,it,cls==="row");return c}
+function job(j){const c=el("article","card"),b=el("div","bd"),h=el("h3");h.append(link(j));b.append(el("span","tag",j.kind||"Job"),h);
+ const ch=el("div","chips");(j.tags||[]).forEach(x=>ch.append(el("span",null,x)));b.append(ch,foot([j.org,j.location,ago(j.published)].filter(Boolean).join(" · "),j,"job"));c.append(b);return c}
+function grid(cls,items,c2){const g=el("div",cls);items.forEach(i=>g.append(card(i,c2)));return g}
+function widget(full){
+ const d=(data.jobs&&data.jobs.demand)||{melbourne:0,cambodia:0,skills:[]},mx=Math.max(d.melbourne,d.cambodia,1),w=el("div","wid");
+ w.append(el("span","tag","Geospatial hiring · last 7 days"));const b=el("div","bars");
+ [["Melbourne / Australia",d.melbourne],["Cambodia",d.cambodia]].forEach(([n,v])=>{const r=el("div","bar2");const i=el("i");i.style.width=(v/mx*100)+"%";r.append(el("span",null,n),i,el("b",null,String(v)));b.append(r)});w.append(b);
+ if(full&&d.skills.length){const c=el("div","chips");d.skills.forEach(([k,n])=>c.append(el("span",null,k+" · "+n)));w.append(c)}
+ if(!full){const a=el("a",null,"See geospatial jobs →");a.href="#jobs";a.onclick=e=>{e.preventDefault();show("jobs")};w.append(a)}return w}
+function render(){
+ const o=$("#out");o.replaceChildren();document.querySelectorAll("#tabs button").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.id===cur)));
+ if(!data||!data.generated){o.append(el("div","state","The first update hasn't run yet. In GitHub, open Actions, choose Update news, and press Run workflow."));return}
+ if(cur==="saved"){const s=saved.filter(match);o.append(el("h2","sec","Saved for later"));if(!s.length)o.append(el("div","state","Nothing saved yet. Tap ☆ on any story or job."));else o.append(grid("g3",s));return}
+ if(cur==="jobs"){const j=((data.jobs||{}).items||[]).filter(match);o.append(widget(true),el("h2","sec","Geospatial roles and hiring news"));
+  if(!j.length)o.append(el("div","state","No matching items yet."));else o.append(grid("g3",j));
+  o.append(el("p","meta","Listings come from public feeds. Many job boards block automated access, so this mixes real postings with hiring and demand news. Always open the link to confirm."));return}
+ const items=((data.tabs||{})[cur]||[]).filter(match);if(!items.length){o.append(el("div","state","No stories match."));return}
+ o.append(widget(false));const lay=el("div","lay"),side=el("div");items.slice(1,5).forEach(i=>side.append(card(i,"row")));lay.append(card(items[0],"hero"),side);o.append(lay);
+ if(!q){const m=Object.entries(data.tabs).map(([k,v])=>v[0]).filter(Boolean);if(m.length){const b=el("section","band");b.append(el("h2","sec","Must read"),grid("g4",m));o.append(b)}}
+ const r=items.slice(5);if(r.length){o.append(grid("g3",r.slice(0,3)));if(r.length>3)o.append(grid("g4",r.slice(3)))}}
+function show(id){cur=id;history.replaceState(null,"","#"+id);render()}
+TABS.forEach(t=>{const b=el("button",null,t[1]);b.type="button";b.role="tab";b.dataset.id=t[0];b.onclick=()=>show(t[0]);$("#tabs").append(b)});
+$("#sv").onclick=()=>show("saved");$("#sc").textContent=saved.length;
+$("#q").oninput=e=>{q=e.target.value.trim().toLowerCase();render()};
+function theme(){const d=document.documentElement.dataset.theme==="dark";$("#th").textContent=d?"Light":"Dark"}
+$("#th").onclick=()=>{const n=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=n;ls.set("mb:theme",n);theme()};theme();
+const CITY=[["Phnom Penh","Asia/Phnom_Penh",11.5564,104.9282],["Melbourne","Australia/Melbourne",-37.8136,144.9631]],bar=$("#bar"),spans={};
+const WX=c=>c===0?"Clear":c<4?"Cloudy":c<50?"Fog":c<70?"Rain":c<80?"Snow":c<90?"Showers":"Storm";
+CITY.forEach(([n,tz,la,lo])=>{const s=el("span");bar.append(s);spans[n]={s,tz,t:""};
+ fetch("https://api.open-meteo.com/v1/forecast?latitude="+la+"&longitude="+lo+"&current=temperature_2m,weather_code").then(r=>r.json()).then(d=>{spans[n].t=Math.round(d.current.temperature_2m)+"°C "+WX(d.current.weather_code);tick()}).catch(()=>{})});
+function tick(){CITY.forEach(([n])=>{const x=spans[n];x.s.replaceChildren();x.s.append(el("b",null,n+" "),document.createTextNode(new Intl.DateTimeFormat("en-AU",{timeZone:x.tz,weekday:"short",hour:"2-digit",minute:"2-digit"}).format(new Date())+(x.t?" · "+x.t:"")))})}
+tick();setInterval(tick,3e4);
+const fx=el("span");fx.textContent="Rates loading…";bar.append(fx);
+fetch("https://open.er-api.com/v6/latest/AUD").then(r=>r.json()).then(d=>{const u=d.rates.USD,k=d.rates.KHR;fx.textContent="AUD→USD "+u.toFixed(3)+" · USD→AUD "+(1/u).toFixed(3)+" · AUD→KHR "+Math.round(k).toLocaleString()+" · 10,000 KHR→AUD "+(1e4/k).toFixed(2)}).catch(()=>{fx.textContent="Exchange rates unavailable right now."});
+fetch("news.json?"+Date.now()).then(r=>r.json()).catch(()=>null).then(d=>{data=d;render();if(!d||!d.generated)return;
+ const st=Object.entries(d.status||{}),ok=st.filter(([,v])=>v.startsWith("ok")).length;$("#fp").textContent=ok+"/"+st.length+" sources OK";
+ st.forEach(([k,v])=>{const p=el("div",v.startsWith("ok")?"":"bad",k+": "+v);$("#fb").append(p)});
+ const old=Date.now()-new Date(d.generated)>36*36e5;$("#ft").textContent="Updated "+new Date(d.generated).toLocaleString("en-AU",{dateStyle:"medium",timeStyle:"short"})+(old?" — this looks out of date; check the daily update is still running.":".")+" Headlines and pictures belong to their publishers."});
+</script></body></html>
