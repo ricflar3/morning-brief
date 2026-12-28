@@ -1,153 +1,261 @@
 {
- "generated": "2026-12-27T21:23:45.763764+00:00",
+ "generated": "2026-12-28T21:29:04.999298+00:00",
  "tabs": {
   "melbourne": [
    {
-    "title": "Fire - Structure Fire - Middleborough Rd, Burwood East",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMzlYUFBuOFh1dmpNMXVfYkR0R0pFSDVRT2pmYnByM1dldjNDZlN6YzNCSVk5QUFaOFgzWWlsRUZ0U0ZuSGRZYjgwRENIX2Fha0pJdTBSbmJKbXNpdy1zc1lLY1BuakpTM1hSSHpEWEFta2MyRmItRWJ1SnNmeHlCb19LN0ZvVDRt?oc=5",
-    "summary": "",
-    "image": "",
-    "published": "2026-12-27T20:41:51+00:00",
-    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-    "tag": "Melbourne"
-   },
-   {
-    "title": "Blair Harris with the Melbourne Chamber Orchestra",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdXpFbUl3c1FaWHlSZmRlNHhJdXZCd291MUhRQ1FKUEJPVG9Pd1hkSFhubVRQcUFyejk2RnNvY0VOSkVNTHlsZ09vZk4tRmc4YUVMR2toYjJpMEVIc3Ezc3hLYjN2NEpPZW5LWGprUGhSS3BlSEdTT18yVWRFSTdndm83dXdjR0N3R1E4UGtod3lxYXNCMk9ZQ2tXVkVlS2hFcmtBbld3VkxxYXZ0RTFLcFYwSmtHWlE?oc=5",
-    "summary": "",
-    "image": "",
-    "published": "2026-12-27T19:34:09+00:00",
-    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-    "tag": "Melbourne"
-   },
-   {
-    "title": "Fire - Structure Fire - Nott St, Port Melbourne",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcE5xeWFzMFRQT2N4Y1hFS25ZeWpScXVVM0ozRFVUQkluR3A4UDM4cmdYcEZ2MHRPdE5ZbkEzVTEyRTdYaS0ySEw0SENCUUR0ckpPTE9MM3p4UU1DNkY2bG83d09rX0o2WFVvTmFvX1VDeVRKNjdsYXJtQTI1WDNOOWtyUFVTZThr?oc=5",
-    "summary": "",
-    "image": "",
-    "published": "2026-12-27T18:56:26+00:00",
-    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-    "tag": "Melbourne"
-   },
-   {
-    "title": "Inside the fall of a Melbourne hospitality empire and the mass exodus at Heartbreaker",
-    "url": "https://www.theage.com.au/national/victoria/inside-the-fall-of-a-melbourne-hospitality-empire-and-the-mass-exodus-at-heartbreaker-20261228-p61o9k.html?ref=rss&utm_medium=rss&utm_source=rss_national_victoria",
-    "summary": "Heartbreaker is known as a Melbourne party bar, with New York-style pizza, fun drinks and good vibes. But former staff say working there was no party.",
-    "image": "https://static.ffx.io/images/$zoom_4.13671875%2C$multiply_0.3720%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/c575321745ff6485452fa15e23282e089d27ab6651696de75bf80cbcb1f92b77",
-    "published": "2026-12-27T18:00:00+00:00",
+    "title": "Grave fears for man missing after boat crash on Murray River",
+    "url": "https://www.theage.com.au/national/victoria/grave-fears-for-man-missing-after-boat-crash-on-murray-river-20261229-p61p3m.html?ref=rss&utm_medium=rss&utm_source=rss_national_victoria",
+    "summary": "Emergency services were called to the Murray River about 6.15pm Monday after reports that four men had fallen into the water when their boat capsized.",
+    "image": "https://static.ffx.io/images/$zoom_0.2149%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/5ccd31d94dc4b463d62d8d0c67c2d416ff462ddd",
+    "published": "2026-12-28T20:49:20+00:00",
     "source": "The Age",
     "tag": "Melbourne"
    },
    {
-    "title": "Fire | Fire - Non Structure Fire - Dole Av, Reservoir",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZlJNT1B1TC1LZ0FwWHhDZjN2U0RvOUV6WlNMSTRFeVlvVXRuOUhaZ0pSdklxdmJ0SnQxbkpTWFpvMkF3VnJTc19iTy1FMUw3TXpqWk90MkVnNzFvaFBhWllHMkhYdWtjZE05dk9aVkMzczZqdi0tdHdrbFA4dGxnM2I3cWdsYUFh?oc=5",
+    "title": "Victoria braces for 'catastophic' bushfire conditions",
+    "url": "https://www.theage.com.au/national/victoria-braces-for-catastophic-bushfire-conditions-20261229-p61p4a.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+    "summary": "Parts of the state are being warned of dangerous conditions.",
+    "image": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/522a281b6222676c023797ca81a32b10299dabe7",
+    "published": "2026-12-28T20:12:50+00:00",
+    "source": "The Age (Melbourne mentions)",
+    "tag": "Melbourne"
+   },
+   {
+    "title": "Two killed in jetski crash",
+    "url": "https://www.theage.com.au/national/two-killed-in-jetski-crash-20261229-p61p40.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+    "summary": "A man and a primary school-aged girl have died after they were struck by a jetski at Altona Pier in Melbourne",
+    "image": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/13d3c543260b9e1d29a0b319449737b5e5e9a574",
+    "published": "2026-12-28T19:18:49+00:00",
+    "source": "The Age (Melbourne mentions)",
+    "tag": "Melbourne"
+   },
+   {
+    "title": "‘Trapped in an emergency’: Disability homes in bushfire areas to lose specialist buses",
+    "url": "https://www.theage.com.au/national/victoria/trapped-in-an-emergency-disability-homes-in-bushfire-areas-to-lose-specialist-buses-20261229-p61mo5.html?ref=rss&utm_medium=rss&utm_source=rss_national_victoria",
+    "summary": "Despite state-approved survival plans mandating on-site evacuation vehicles, a major provider is moving to slash its fleet, which it got for free, to cut costs.",
+    "image": "https://static.ffx.io/images/$zoom_0.8273%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_95/t_crop_custom/q_86%2Cf_auto/e61a0741f26a587c4c0cbe2a1c88d5074a4c8db1",
+    "published": "2026-12-28T18:30:00+00:00",
+    "source": "The Age",
+    "tag": "Melbourne"
+   },
+   {
+    "title": "‘Envy of the golf fraternity’: How a club’s fight for survival landed it in the Supreme Court",
+    "url": "https://www.theage.com.au/national/victoria/envy-of-the-golf-fraternity-how-a-club-s-fight-for-survival-landed-it-in-the-supreme-court-20261229-p61o9l.html?ref=rss&utm_medium=rss&utm_source=rss_national_victoria",
+    "summary": "A years-long stoush over the sale of valuable land at a Melbourne golf course has entangled some of the city’s best-known billionaires and key business identities.",
+    "image": "https://static.ffx.io/images/$zoom_3.53%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_jpg/53eb0dc4e4ae3438217721125b1d77c08b00b82e",
+    "published": "2026-12-28T18:00:00+00:00",
+    "source": "The Age",
+    "tag": "Melbourne"
+   },
+   {
+    "title": "‘Everyone was screaming’: Premier flags changes after jet-ski kills man and child at Altona beach",
+    "url": "https://www.theage.com.au/national/victoria/two-killed-when-struck-by-jet-ski-at-altona-pier-20261228-p61p3a.html?ref=rss&utm_medium=rss&utm_source=rss_national_victoria",
+    "summary": "A man and a girl were pulled unresponsive from the water about 5.30pm on Monday, police said.",
+    "image": "https://static.ffx.io/images/$zoom_0.5209050664043285%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_109/t_crop_custom/q_86%2Cf_auto/50e4fe03a84ab3d5dfdb736fb51821c4dafdcf89",
+    "published": "2026-12-28T17:54:17+00:00",
+    "source": "The Age",
+    "tag": "Melbourne"
+   },
+   {
+    "title": "Fire - Structure Fire - Plummer St, Port Melbourne",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaHFlRmRpY245T0tVeTBwVXIzZ2FWVFlxb2stTmhFNUNDdUdqS2xFSTNsMEZOMlROZGRUVkpJeVEzMUJOdUVuRkVoSGdZSUxxYTZyOTlnTk5FNDg2RkZXR3dxRmdJSUNJcHZLbTRRdTBQOV9ocHZ0eHVPaVI1QnVRZUZjTk44dHVx?oc=5",
     "summary": "",
     "image": "",
-    "published": "2026-12-27T16:58:12+00:00",
+    "published": "2026-12-28T17:20:30+00:00",
     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
     "tag": "Melbourne"
    },
    {
-    "title": "Fire | Fire - Nirvana Cr, Bulleen",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZS1wdVc2ZGVaSFIwQU1mU2pqNXBGOThYR3FnUW5GQzZnTnNjNGhyNC15V0VWTEhfZnByRWlmUDI4dlRma3FEVEgyemYxVWtvQnR2aTZSZjZtZUZ5NGZmQWt1bjk3TWNQcE5ZMnhYcFBWUGJyeXYwZHNaTEllelFsOXNKZGFGYTJu?oc=5",
+    "title": "Lisa decided against sleeping in a mouldy caravan. It cost her her life",
+    "url": "https://www.theage.com.au/national/victoria/lisa-decided-against-sleeping-in-a-mouldy-caravan-it-cost-her-her-life-20261228-p61p2s.html?ref=rss&utm_medium=rss&utm_source=rss_national_victoria",
+    "summary": "A Melbourne woman died early on Monday after trees fell on the holiday shack where she was staying with her family.",
+    "image": "https://static.ffx.io/images/$zoom_1.3238%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_78/t_crop_custom/q_86%2Cf_auto/c3c2ffafc3f4e8ca68265d2fd2c1b86092a8a6c1a1088b447a92f312d298d153",
+    "published": "2026-12-28T09:33:59+00:00",
+    "source": "The Age",
+    "tag": "Melbourne"
+   },
+   {
+    "title": "Let Wilson government get on with the job",
+    "url": "https://www.theage.com.au/national/victoria/let-wilson-government-get-on-with-the-job-20261228-p61p12.html?ref=rss&utm_medium=rss&utm_source=rss_national_victoria",
+    "summary": "Readers have differing opinions on whether Jess Wilson’s state government has a “mandate” to do fulfil its policy agenda.",
+    "image": "https://static.ffx.io/images/$zoom_0.3363%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_48%2C$y_0/t_crop_custom/q_86%2Cf_auto/7a788ba62d76fda2ce9084c6370d782f28013289",
+    "published": "2026-12-28T09:00:00+00:00",
+    "source": "The Age",
+    "tag": "Melbourne"
+   },
+   {
+    "title": "‘New frontier’ of abuse: Paedophile earned almost $1m from game before arrest",
+    "url": "https://www.theage.com.au/national/victoria/new-frontier-of-abuse-paedophile-earned-almost-1m-from-game-before-arrest-20261228-p61n78.html?ref=rss&utm_medium=rss&utm_source=rss_national_victoria",
+    "summary": "A judge has warned AI is increasingly being used to create abuse material following two Victorian cases that included childcare centre simulations, incest and images of real children.",
+    "image": "https://static.ffx.io/images/$zoom_0.2537%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/653e76e6b7017636a0284f37d065014004e853eb",
+    "published": "2026-12-28T08:30:00+00:00",
+    "source": "The Age",
+    "tag": "Melbourne"
+   },
+   {
+    "title": "Blundell's brilliant century puts New Zealand in control at the MCG - Day 3 - AUS v NZ - Melbourne",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQjNDSUFqZUcwR3FkUkllRHF1NEQtb3hiR2lfN1pCZlV4SWxJaDYwNWJKb0ZJWVNtVHhpMTVsTkhtRjd3WGlRVG52VzZ3ZG1zVGxyOUN4RU11UlpDVExOLTV4ZU1VTENqUEFhRUY4Sk9HQnJBRHRtcl9MZVFBYjdlbVV5Y3UtOGxTYkxjMEMwaUIxUkZrd0FfUmpiS3pMNVpJM0JFUFB0STNPdy1NLXpUZGFxX2xEUDBhOGJPTkx2N1hpRmdXN0YyNnJoOA?oc=5",
     "summary": "",
     "image": "",
-    "published": "2026-12-27T13:34:25+00:00",
+    "published": "2026-12-28T08:17:15+00:00",
     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
     "tag": "Melbourne"
    },
    {
-    "title": "Father loses life in kayak tragedy just six weeks after birth of daughter",
-    "url": "https://www.theage.com.au/national/victoria/father-loses-life-in-kayak-tragedy-just-six-weeks-after-birth-of-daughter-20261227-p61oxa.html?ref=rss&utm_medium=rss&utm_source=rss_national_victoria",
-    "summary": "The 24-year-old Bayswater North father was celebrating Christmas with his partner and newborn baby when he went missing while kayaking.",
-    "image": "https://static.ffx.io/images/$zoom_0.8248%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_156/t_crop_custom/q_86%2Cf_auto/a5c5a56c0315b9f55f09a4fa6b8e6496a0068841",
-    "published": "2026-12-27T11:17:27+00:00",
-    "source": "The Age",
-    "tag": "Melbourne"
-   },
-   {
-    "title": "Wilson government stumbles in its haste",
-    "url": "https://www.theage.com.au/national/victoria/wilson-government-stumbles-in-its-haste-20261227-p61owt.html?ref=rss&utm_medium=rss&utm_source=rss_national_victoria",
-    "summary": "The protest vote ousting the Labor government at last month’s state election does not give Jess Wilson’s new government a pass to do as it wishes writes a reader.",
-    "image": "https://static.ffx.io/images/$zoom_0.5%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_91%2C$y_0/t_crop_custom/q_86%2Cf_auto/3f00f35c28d94b512e615500d15d7b111e3121d7",
-    "published": "2026-12-27T09:00:00+00:00",
-    "source": "The Age",
-    "tag": "Melbourne"
-   },
-   {
-    "title": "How this school held on to its selective program (and senior enrolments are soaring)",
-    "url": "https://www.theage.com.au/national/victoria/how-this-school-held-on-to-its-selective-program-and-senior-enrolments-are-soaring-20261227-p61jx3.html?ref=rss&utm_medium=rss&utm_source=rss_national_victoria",
-    "summary": "Search our interactive to see if your school also has a surge in year 11 enrolments.",
-    "image": "https://static.ffx.io/images/$zoom_0.5866%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_333%2C$y_32/t_crop_custom/q_86%2Cf_auto/e79dfe672751b66dbee080361bedd093cd4ccd81",
-    "published": "2026-12-27T08:56:00+00:00",
-    "source": "The Age",
-    "tag": "Melbourne"
-   },
-   {
-    "title": "Former Wimbledon player and 2027 Open coach denies attacking man with tennis racquet",
-    "url": "https://www.theage.com.au/national/victoria/former-wimbledon-player-and-open-coach-denies-attacking-man-with-tennis-racquet-20261227-p61o2z.html?ref=rss&utm_medium=rss&utm_source=rss_national_victoria",
-    "summary": "Peter Dellavedova, 65, is alleged to have used a racquet to strike a 63-year-old who uses a walking aid.",
-    "image": "https://static.ffx.io/images/$zoom_0.3107%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_229%2C$y_0/t_crop_custom/q_86%2Cf_auto/8f97c37c5039fd4cee2730be29107feb71f2cc34",
-    "published": "2026-12-27T08:39:48+00:00",
-    "source": "The Age",
-    "tag": "Melbourne"
-   },
-   {
-    "title": "Australia stumbles into untimely transition, with NZ poised to profit in Melbourne",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQlNoLWhsTnVhNDZyVXhUVnkwWnBJd3NpbVlLTWY0akNQU0JLSlJYcDREamlFZUVTN2hMMERqM0Q4TTRtam5vWmstZFd3VnlDVjh0TnZxMFRsdk5WSklLMkJaZzlNOEw3VVFaYjVuczhEWC1waVZPYVNURkg1MWJMZTZSUUN1TzdvaUtGZzZia2V6ZVZpbXllSkJUUWg1UFJIVGxOT1J3?oc=5",
+    "title": "Two dead, two injured after jet ski hits swimmers at Melbourne beach",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX3hDRjBodU9iWWgteERneDYyZG83M0tsVlhjNjFMSFB5NVlTalE5bmsyZDlaTTFIOWs2YndVTlZBRVBpeG8tLWRHa1J0WUlLV2Y4SF9SaUlrRThBSkNSY1JKUmpydGU3bk00QnQ4WVBRQjlqSWVvVE5qNV91c0MxZlh6Q3cwMmlLNkI1Q1JTeG5ORTRRTjhFcG5LWVQ1Rm1BdlhtaHRQbnBGM3BDOUE?oc=5",
     "summary": "",
     "image": "",
-    "published": "2026-12-27T07:59:53+00:00",
+    "published": "2026-12-28T08:15:03+00:00",
     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
     "tag": "Melbourne"
    },
    {
-    "title": "They didn’t know many of their neighbours before a fire destroyed their home. Now they have hugged everyone in town",
-    "url": "https://www.theage.com.au/national/victoria/they-didn-t-know-many-of-their-neighbours-before-a-fire-destroyed-their-home-now-they-have-hugged-everyone-in-town-20261227-p61owy.html?ref=rss&utm_medium=rss&utm_source=rss_national_victoria",
-    "summary": "A Dereel couple whose home was razed by fire have been embraced by the town. They are now urging Victorians to check their fire plans as the heat returns.",
-    "image": "https://static.ffx.io/images/$zoom_0.689453125%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_56/t_crop_custom/q_86%2Cf_auto/94f8bbd2d85f2e9cf2102cdf7282095a245f3f30",
-    "published": "2026-12-27T07:44:16+00:00",
-    "source": "The Age",
-    "tag": "Melbourne"
-   },
-   {
-    "title": "Australia's bowlers fight back after batting collapse - Day 2 - AUS v NZ - Melbourne",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ2t1TklkUllvU21VOTg5cEtZTDVJUHU0Rlh6T2FueXRzYnNIeUlkTWdSeGVxOUs4R2xhMW1kVW5LbTBreWM1VjVPSHVZb2FXa0EyQ2FURTlNa1d5a2ZrZUR4QVZXUWw1WEtySWhTZ2R4V1FUNkJjZXpPVm9mUE9aVUhNSXRRTVczTV84RURTa0ZFeTRkUXhwWUVRLS1KY0ZSSnpwaXdTaHEwbzdiV2QxTXVCcw?oc=5",
+    "title": "Motor Vehicle Accident | Accident / Rescue - Road Accident - Winchelsea",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa01ka2hRY1hyWUcxZmlYdmpqU0tBT0Q4SGx4RmZ2YURVRzk3SV9wcUZsZEQ3a0dnM2ZXY0otSDZYazFrUEoxWVpzUU55NW4wMUdrYlBQTzRfTUNhTm5sOGxDVmItQVM5MGdycnJWZEpuU2dCVnhqMExsSUtLM2RzYWUxMUJWLXZL?oc=5",
     "summary": "",
     "image": "",
-    "published": "2026-12-27T07:30:00+00:00",
+    "published": "2026-12-28T07:45:46+00:00",
     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
     "tag": "Melbourne"
    },
    {
-    "title": "This is Victoria’s bike theft capital, where one in five stolen bikes were pinched",
-    "url": "https://www.theage.com.au/national/victoria/from-the-cbd-to-carlton-melbourne-s-worst-suburbs-for-bike-theft-20261227-p61htg.html?ref=rss&utm_medium=rss&utm_source=rss_national_victoria",
-    "summary": "Victoria’s bike theft tally remains high, with about 18 bikes stolen every day on average. Search your suburb and see the crime data for the past decade.",
-    "image": "https://static.ffx.io/images/$zoom_0.1841098748261474%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_98/t_crop_custom/q_86%2Cf_auto/2cbd698fe48854ca36a061ee48b1dd64f4f86ffa",
-    "published": "2026-12-27T02:00:00+00:00",
+    "title": "Uncontrollable and unpredictable fire conditions expected to be worst since January blaze",
+    "url": "https://www.theage.com.au/national/victoria/uncontrollable-and-unpredictable-fire-conditions-expected-to-be-worst-since-january-blaze-20261228-p61p0i.html?ref=rss&utm_medium=rss&utm_source=rss_national_victoria",
+    "summary": "Festivals, trains and camping holidays have been cancelled as Victorians prepare for searing temperatures.",
+    "image": "https://static.ffx.io/images/$zoom_0.2584818159628997%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_39/t_crop_custom/q_86%2Cf_auto/2b4b3b7189727b10c6fc9ce5f61639f01f8ae73f",
+    "published": "2026-12-28T07:42:27+00:00",
     "source": "The Age",
     "tag": "Melbourne"
    },
    {
-    "title": "Structure Fire | Fire - Building Fire - Melbourne St, Mulwala (Nsw)",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcTdpX3FfZkk1cHZtLTc1clBfZjM0R0tyREJCNEsxNWdGMnZZVzkwZFZkNkwwM28ta2dJYk1rd1N4UWRWcjJWUkVBOFZIclQ3SmVJdlhZcnFrMTdmOHR1amdJRHo1TzJPQ0h2R3B2N1hLZy1EeW50ZzJuVTgwWnhPem5UY00yWnA5?oc=5",
+    "title": "Cricket: Nick Cummins on the Renegades' BBL future and the state of Victorian cricket",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdVVXN3FSbHVDWWpfSXlPb3c1aWRHLTFKVEEwRXE4U3lyY0JFaGtLMnJvLTJnWTlYOTRvb25RNDBrUlZ2c1RRbjF3QnBTTlRubURObGkybTU5TTMtNG5DNFRwYVR3eTZKV0pDRVlycDVnWU5sQi1wSkZfOFprRTVoakpxYlpXZHAxZWhQNlAxSDlURTRXUjZzTlBfdmlacXBvQ2lXWm9rNVNWbmpTUmplcW96MXBBbktHZUxvSjVuZ0VRWFF5?oc=5",
     "summary": "",
     "image": "",
-    "published": "2026-12-26T23:40:21+00:00",
+    "published": "2026-12-28T06:05:10+00:00",
     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
     "tag": "Melbourne"
    },
    {
-    "title": "The South Yarra school cafe serving up financial literacy to primary students",
-    "url": "https://www.theage.com.au/national/victoria/the-south-yarra-school-cafe-serving-up-financial-literacy-to-primary-students-20261227-p61kss.html?ref=rss&utm_medium=rss&utm_source=rss_national_victoria",
-    "summary": "An independent school in South Yarra is offering its students a hands-on way to gain experience with money and savings.",
-    "image": "https://static.ffx.io/images/$zoom_0.14041368337311058%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/q_86%2Cf_auto/ffdf21d0040ee06ecc0a1c0796352d7deb671062",
-    "published": "2026-12-26T18:50:00+00:00",
-    "source": "The Age",
+    "title": "Motor Vehicle Accident | Accident / Rescue - Road Accident - Berwick",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTTRfZFlrblJwUUFWS0JxanJUbk1fa1R6Q3hlVzVvZ205X3dRRTYzblp2T3Nyb3JETjF1Rk1CeUlSWVdjNnFjSFdPQnNZZ1duTnk4WE1nczY4M2pfZ0VqVVFKeWVWWUM4WWVmTF9ObEZxTElJQ0tJRzVsdE00Y3g5UDg1MmNuRVJa?oc=5",
+    "summary": "",
+    "image": "",
+    "published": "2026-12-28T03:27:11+00:00",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "tag": "Melbourne"
+   },
+   {
+    "title": "The card or cash dilemma in the cyber attack world",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOem54TGo3NXBSNXhLaE5LSDBWODN5U1czaWk2Yi00X2JlcTRhSTVmQXJEWUo1QnY2X1FOeVlWb1RGY1JaLVA1YmUwNUpMcUF6TEFYb0Jka1hkSHhhUTZCV19Ba09QLUR6RHU1aVBmNThjNVpHam1IUHkzc1NXWXhyNkxib1FoTXdIaUozMGlXRDc3cUZwc1lIb0RPc09mMTlOQkNfZWlLQ0hxZDU0REVDZmhR?oc=5",
+    "summary": "",
+    "image": "",
+    "published": "2026-12-28T02:17:36+00:00",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "tag": "Melbourne"
+   },
+   {
+    "title": "Melbourne man dies after Christmas Day e-scooter crash",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSUsya3dzRXR6MnB6dXFfaG1lNV9TREhTQ2VlZFFzNktvZzg2ZmhTVzhqczdfdFVNc0twcmZJUWlEYUk4NWNTX3V3QnhXZ3FUSzFrYUxZLXpjd1F4TnpEckpvREJJaENSY2hOcXVSRU0ycHlaSm9tbEFrNjhqd3pYZ1JYei1HZGptUElLRW9n?oc=5",
+    "summary": "",
+    "image": "",
+    "published": "2026-12-27T22:12:44+00:00",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
     "tag": "Melbourne"
    }
   ],
   "cambodia": [
+   {
+    "title": "Kuy identity and collective land rights at the heart of Preah Vihear dispute",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOVRBU2RmRTk0OXJpM3c4R0d4aWZGbGhXVzh3OUw4eGNMMzQwdUVpdDZCcFB3NjhBb202Y0FKQ1pEYXAwZTlJcVVUcWdiazEwTm1WSVF0YnY4ZWNDeXA2VnJBU1NxSjViWWE5UFBqSzJGMnRkakFqY25tTnJ1QWwzeE5vOWMtajMzdldoQ0hPX2RZN0xVak1XRXFMU2xaNEw5Wml5T1VYWXM2RUdWQ0NiSkhB?oc=5",
+    "summary": "",
+    "image": "",
+    "published": "2026-12-28T09:14:02+00:00",
+    "source": "Phnom Penh Post",
+    "tag": "Cambodia"
+   },
+   {
+    "title": "‘Only labour ministry can approve overseas recruitment’ say authorities, as South Koreans detained",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPamI3SFZxN2JuZF9OVUZIaGFwZHhtYzF6QlhtZ2hYb1FCM0h3bWM4ZW5uS2RSdE5OenFUekxKbXYtb1dxSnFsd3gwVm5QVl9CLUxwbDVPVkhySEtXMUhBSnY0T2xvTVdoLXZuXzIwblo2RlRIbi1XWU9VSy1DNmxkSkRSb1NQcXBndTVucVBuaWt3dDBGd0gxTGlsUDJqaW9NN0NQZHpCYVZQVlNZYnowSGRBeW1tbi0zTFZFT0V3V25BVER2M3BscTVGZw?oc=5",
+    "summary": "",
+    "image": "",
+    "published": "2026-12-28T06:59:26+00:00",
+    "source": "Phnom Penh Post",
+    "tag": "Cambodia"
+   },
+   {
+    "title": "Young Politicians Urged to Build Public’s Trust in Democratic and Electoral Process",
+    "url": "https://cambojanews.com/young-politicians-urged-to-build-publics-trust-in-democratic-and-electoral-process/",
+    "summary": "Young Cambodian politicians who recently returned from a Japan​​ exchange program are now expected to demonstrate their experience to the country’s political landscape and democratic development.",
+    "image": "https://cambojanews.com/wp-content/uploads/2024/01/2023-07-23-11.58.19.jpg",
+    "published": "2026-12-28T00:00:26+00:00",
+    "source": "CamboJA News",
+    "tag": "Cambodia"
+   },
+   {
+    "title": "Reopening of Cambodia-Thailand border is a distant prospect, Thai PM says",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM3duMVpVTkYtSDd5R2Z3Q3pyLVBBVnBwbHVweVVVaUpQS1FuenZNVWZ3cUVjWkJSa0hVZ003ZzJwUlo4NmViMjZDc3BScm0yZkNaUHZjUUNraF8yNU8xVEQ0aTZSbXFzT2QxQ3hseXNCbEdyU3hQNjJhTU5Yb0d3a2JXZzFLUHROTGlwa0twTm5FVl9OWktWeGRzbjRSeVFKU0pEc1EyemFUV2FGTVdBaXVR?oc=5",
+    "summary": "",
+    "image": "",
+    "published": "2026-12-27T18:26:52+00:00",
+    "source": "Khmer Times",
+    "tag": "Cambodia"
+   },
+   {
+    "title": "Siem Reap airport investor warns of bankruptcy over toll fees",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWHNCeWp3b0ExdThlV2lBYUFRVkFQbFJMX2p3X21MaGk4eEJycWNjVGQxMUpsM0hoVzdlOUs2NHZpOW5DUE9EdjNZNW1ZSGhOYjNMVlNjRWVObnlHRmFQcUNKY1dxU0ZCMTItVjBwcmhfcy1VU05VN0ZNMzd6d2c3SWpSbWprVEZhQmMxVWZrdG12U3dsUHhUNkN3MFZSbW5WXzRR?oc=5",
+    "summary": "",
+    "image": "",
+    "published": "2026-12-27T18:25:57+00:00",
+    "source": "Khmer Times",
+    "tag": "Cambodia"
+   },
+   {
+    "title": "Taekwondo fighters chase global glory after nationals",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR3JDRElTZWZWMUJNRGJtUkRCY2pRSWg2X1JYVUhNZ3dNSjZGME9zQ0VEeUo1cFlhck9PcVQtTmk3SWNRVDZSUnpYMFJxU2YtaHFjUUZ6dEZHSGlzTjhOVld5WlUySUZZeVJzeEc2WENFMlk3NlE1TmlJSzZXbHgxZl9zcVZqY1dFY3U3NkZBQlR4WlJjUmctTA?oc=5",
+    "summary": "",
+    "image": "",
+    "published": "2026-12-27T17:19:27+00:00",
+    "source": "Khmer Times",
+    "tag": "Cambodia"
+   },
+   {
+    "title": "Air Cambodia launches first flight to Russia",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMExBeVhGWDRrb25hZUNDLUd3dGxra1BJSm5GUmp6V3hWa2p3elV0eDk3X3RJT3VudFBocjgyNDQ1SzZNcldzN3VDUmJkQ0pWeG5NbkJTWE9QNjh1QkFDb09qVVpHTy10M1BaWVJFUEZlUnQ3QXRnaHJfUkpvZXpKV2IzRk5mN25VcG1vSQ?oc=5",
+    "summary": "",
+    "image": "",
+    "published": "2026-12-27T17:05:11+00:00",
+    "source": "Khmer Times",
+    "tag": "Cambodia"
+   },
+   {
+    "title": "Motorcyclist shoots pedestrian in leg after Phnom Penh street argument",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUWQ2d1k3T1RlVUFSUV9EbjllWjRpTG5qdlpZd0VacTZKM25YVEVqdFVvWUNaeFMyTkdtMkRlRFp4cUFiYmlmdTdMYXJfMTlCVFh6MXZCSXhON0dkbXJjc01nQnlyaFMtdjJ6VHFoS3ludVpEVUJFUnBPTk5uNkUwQ1ZxZzYzd2hSM1ZnVUl1VnBDb01mRjJzZ1o4VmpMdThmME15T25xd0hJcTVWdUww?oc=5",
+    "summary": "",
+    "image": "",
+    "published": "2026-12-27T17:04:43+00:00",
+    "source": "Khmer Times",
+    "tag": "Cambodia"
+   },
+   {
+    "title": "Siem Reap unveils lineup of sports, music and fireworks for Peace Day and New Year’s Eve",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQelBlVmp4aWx1SE53bTJaOHF3cDVGSkU1cFZENW9VLThEVTVVMDd0X3FTalNpYnhhZDhzZUkwbU9VTXhnLWo5aVB0RlBLbzlwVmFRbnZDWndHcGpyWXdqcGkwamJhbHNwZHVIekZpSWZpOXBTNHlZNk9BQ250a3ZOamVMcU56RWNwZUVSM2dYM09ucV94R3daU2xPcXd0YU9yUlowb0NHS3E1czRNSDhOeUhPYUhvaXNqSFRhUElZUTE4eTVT?oc=5",
+    "summary": "",
+    "image": "",
+    "published": "2026-12-27T17:03:59+00:00",
+    "source": "Khmer Times",
+    "tag": "Cambodia"
+   },
+   {
+    "title": "Temperatures drop to 16 ° C for parts of Cambodia",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMUUxUHJPUnp5X0s3TkNfV2ttTHRZM1otRFJCdkdDanJVUjNFb3ZvR21ELUY0Y2VrX1VwWHFhMmdsaHpiUE9YVUpteXlGYjJZX2dVenU2SnV6WlU1bGxFdXBBNldBdHJvUzVQLUd1dWlSWmZxbmpXUjJzZWhOUFZSVlNlSEJxOHRDSjA3dE5faGs?oc=5",
+    "summary": "",
+    "image": "",
+    "published": "2026-12-27T17:03:48+00:00",
+    "source": "Khmer Times",
+    "tag": "Cambodia"
+   },
    {
     "title": "EU urges Cambodia, Thailand to allow displaced civilians to return home",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWnhlMmpFcUVJeDMxOHo0aGMzd0w1ZHBwQWdiNHNWY0otQk1TZzVOZUgwU0NzcHJCWVJ4X3pXOVMxX3dTOEREbUNRSU03UmZ3azdyOTZRa1J2QVRtU0ozVEMyc2JFMG5wWHhmcUFyUUlfSXZCWDdJZ01iMjc5NXVyZXBDX0llTWd4Qm93QnRRN2JwQUNiTTBHeWlmLUNOMzhJZmRSRFd6c2kxdw?oc=5",
@@ -163,69 +271,6 @@
     "summary": "",
     "image": "",
     "published": "2026-12-27T06:56:25+00:00",
-    "source": "Khmer Times",
-    "tag": "Cambodia"
-   },
-   {
-    "title": "Reopening of Cambodia-Thailand border is a distant prospect, Thai PM says",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM3duMVpVTkYtSDd5R2Z3Q3pyLVBBVnBwbHVweVVVaUpQS1FuenZNVWZ3cUVjWkJSa0hVZ003ZzJwUlo4NmViMjZDc3BScm0yZkNaUHZjUUNraF8yNU8xVEQ0aTZSbXFzT2QxQ3hseXNCbEdyU3hQNjJhTU5Yb0d3a2JXZzFLUHROTGlwa0twTm5FVl9OWktWeGRzbjRSeVFKU0pEc1EyemFUV2FGTVdBaXVR?oc=5",
-    "summary": "",
-    "image": "",
-    "published": "2026-12-27T04:09:52+00:00",
-    "source": "Khmer Times",
-    "tag": "Cambodia"
-   },
-   {
-    "title": "SDF and RMA train automotive and farm machinery technicians",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa0FoTnJrZ0RjWGRhbW05b1F4MlFFUDIwZUVMVFl6N0NQQmtpdHEyOUk1NjBGX1Z3SVd1WWRDR1NQeGdodk90SmpfdUhsbElCYmRSNmQzMFdqUzFRSDUyamdPWU9jR3NCckx3X0ZuWG5Va21MQk0zSWZaSFF6b2JaTFlkMDhfdEVpR3pyZk1PMXd1aUJmUm95YnRzcGNiNVZJ?oc=5",
-    "summary": "",
-    "image": "",
-    "published": "2026-12-27T00:10:37+00:00",
-    "source": "Khmer Times",
-    "tag": "Cambodia"
-   },
-   {
-    "title": "Spokespersons are institutional guardians, but must work closely with journalists, says Neth Pheaktra",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNY3U0ZUh4RFpycVFmc2hQU2ZOY0hYRVo4dVdwSTc0VkxIZExQRVZGbHlNako2cXE3cFVxSFE5TFpLN19XQ2MtMkNwMHhha01rbFhZSUlvM3hNdVM0V2EyV09ZeGJibTBZc2JaYmNMbEt6UnhNdm92VzhmOURtNGxJUnhnbHNFNmp0czA3X05aZFhnSFVyNFhQeWUwVDFhUzJLSDl0dUZDd3laY3VORkpKcXpLeVVMa0xMNXJwLXFzTGdXaEZxLVRlUVpISG1Gd1JGTklPY1lR?oc=5",
-    "summary": "",
-    "image": "",
-    "published": "2026-12-26T13:46:30+00:00",
-    "source": "Khmer Times",
-    "tag": "Cambodia"
-   },
-   {
-    "title": "Thai PM to address Cambodia border reopening",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMTVLbFFncGRScm9RSEwzcFE4ZFJDOU01SFg2Y3pFdGFSSzJ5VC1lY0JvNDJaa2ZpTzl5SExwbFVlWWJ5d3Fwc01FTUdyZTJielJUUUtQX2VYaXlkZEZjR2xXQU1CeWZsNnVKaDZpb0xnWUsxakJ5VGZ6bENrRjM3OUY5amI3OWtwM2w0VQ?oc=5",
-    "summary": "",
-    "image": "",
-    "published": "2026-12-26T01:55:20+00:00",
-    "source": "Khmer Times",
-    "tag": "Cambodia"
-   },
-   {
-    "title": "Cambodia and Thailand hold informal RBC talks on ceasefire implementation",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV2tBN1RlZzVCckp3Tk13cV9nLUJ1X3lMVE5laWpDZlpmajJUTENIblBac1Q5a1NXd3FEZHdoTlhkTGpObXR2WXVQNGdySDNuVTdsMlA4endRVHBVaHpKZ0hGcFRrMndQZjJwcUU1UXo1djh3c0VNNENPWWZQOHU2Rmp2V01TdDZNb0ptMUJsaVJFZnp1X2lOMGxKTmRHcFFMeVptenk0Y29mX0dHS2JRekR0TQ?oc=5",
-    "summary": "",
-    "image": "",
-    "published": "2026-12-26T00:16:40+00:00",
-    "source": "Khmer Times",
-    "tag": "Cambodia"
-   },
-   {
-    "title": "Former Phnom Penh airport reopens as public park and standby airfield",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcHRZZmtpSzRIREkxTXJmbXpVdjFEbFpHQkhGeHJGbVM0alA2cVVlUm90VVU2YVZZWnJCZWpMNWVBN2pHLTlOUnRDSElfaVVoZElSTndKRzdldjIzcDRKWWZoTlhXeXUySjFzY0w5VnFqdWhJTFVKNk9NUXJ6ckcwTXVCdGpXaFFYLW9OTUkyT3BxcFQwNzd4dk15LVk5Q3FmQ2VOcHlTZlRQbjRPYmc?oc=5",
-    "summary": "",
-    "image": "",
-    "published": "2026-12-26T00:00:55+00:00",
-    "source": "Khmer Times",
-    "tag": "Cambodia"
-   },
-   {
-    "title": "Pochentong Airport Public Park land stays state-owned, allows limited leasing",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTDVEb2thZjg0a3hiNzZvV1E5T2tvbW9qTk94Yk9SYlVhaGtPS1JXQ25WbnB3aEhyOE0zNE5VQWZXeVhRSzZPSVo0dUdreVp5ZUlNMTctaUF3c0hqTXlyTGxhcVJnMERvX3RNZVByVGJVbG9iT2QtNkRvTkgyWEVySHMwR0RORExTNE5FZ1JtbTlFU0Z6Mzd5VDRLQm5IMFBtMmdHdUxMMVlWOWM3?oc=5",
-    "summary": "",
-    "image": "",
-    "published": "2026-12-25T23:38:10+00:00",
     "source": "Khmer Times",
     "tag": "Cambodia"
    },
@@ -291,159 +336,159 @@
     "published": "2026-12-21T09:36:21+00:00",
     "source": "CamboJA News",
     "tag": "Cambodia"
-   },
-   {
-    "title": "NagaWorld Ex-Workers Mark 1,825 Days of Dispute – Longest Labor Strike in Cambodia",
-    "url": "https://cambojanews.com/nagaworld-ex-workers-mark-1825-days-of-dispute-longest-labor-strike-in-cambodia/",
-    "summary": "The Labour Rights Supported Union of Khmer Employees of NagaWorld (LRSU) continued to strike on Friday, while a coalition of civil society groups criticized the government for failing to resolve the longest labor dispute in the country.",
-    "image": "https://cambojanews.com/wp-content/uploads/2026/12/091A2732-scaled.jpg",
-    "published": "2026-12-18T13:04:54+00:00",
-    "source": "CamboJA News",
-    "tag": "Cambodia"
    }
   ],
   "asean": [
    {
-    "title": "China or Japan? No one in South-east Asia wants to have to choose",
-    "url": "https://www.straitstimes.com/asia/east-asia/china-or-japan-no-one-in-south-east-asia-wants-to-have-to-choose",
-    "summary": "",
-    "image": "https://cassette.sphdigital.com.sg/image/straitstimes/125255d3e651014b9efb0467ca980251d2738767cd2fa129ccd57c966a0bfad1?t=og",
-    "published": "2026-12-27T21:00:00+00:00",
-    "source": "The Straits Times",
-    "tag": "Asia"
-   },
-   {
-    "title": "Singaporean woman among two motorcyclists killed in accident along expressway in Johor",
-    "url": "https://www.channelnewsasia.com/singapore/motorcycle-accident-singaporean-woman-senai-desaru-6738381",
-    "summary": "The accident involved two motorcycles - one ridden by the 24-year-old Singaporean, with a 30-year-old Malaysian woman as the pillion rider - and another by a Malaysian man whose identity has yet to be determined.",
-    "image": "https://dam.mediacorp.sg/image/upload/s--OhrWHty5--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/27/939741997_2257614275166044_834381222913900864_n.png?itok=vvLsHjey",
-    "published": "2026-12-27T16:29:00+00:00",
+    "title": "Skies over Cuba empty after US strikes, airspace bans",
+    "url": "https://www.channelnewsasia.com/asia/cuba-us-strikes-airspace-bans-safety-concerns-6739671",
+    "summary": "Several US and European carriers have cancelled flights to Cuba or said they would avoid its airspace in the wake of the US strike on Havana.",
+    "image": "https://dam.mediacorp.sg/image/upload/s--QrK3v6Ue--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-28T114434Z_1_LYNXMPEMBR0QE_RTROPTP_3_CUBA-CRISIS-USA.JPG?itok=ntKhOkmQ",
+    "published": "2026-12-28T13:48:37+00:00",
     "source": "CNA Asia",
     "tag": "Asia"
    },
    {
-    "title": "India’s West Bengal promises security for Sheikh Hasina as Bangladesh vows to arrest her",
-    "url": "https://www.straitstimes.com/asia/indian-state-promises-security-for-sheikh-hasinas-planned-bangladesh-return",
-    "summary": "",
-    "image": "https://cassette.sphdigital.com.sg/image/straitstimes/3a0e565a86a7b6ab4c63a7dc62b3ca0fc5fc0a6e43536f794c4a8b10072ae563?t=og",
-    "published": "2026-12-27T13:10:41+00:00",
-    "source": "The Straits Times",
-    "tag": "Asia"
-   },
-   {
-    "title": "Thailand could face five months of PM2.5 haze from January 2027",
-    "url": "https://www.straitstimes.com/asia/se-asia/thailand-could-face-five-months-of-pm2-5-haze-from-january-2027",
-    "summary": "",
-    "image": "https://cassette.sphdigital.com.sg/image/straitstimes/9815f4bbadd59294a0ff25949ab283218268e2ec2292d9d2af166699f47426e1?t=og",
-    "published": "2026-12-27T12:55:00+00:00",
-    "source": "The Straits Times",
-    "tag": "Asia"
-   },
-   {
-    "title": "Singaporean woman among two killed in motorcycle crash along Johor’s Senai-Desaru Expressway",
-    "url": "https://www.straitstimes.com/asia/se-asia/singaporean-woman-among-two-killed-in-motorcycle-crash-along-johors-senai-desaru-expressway",
-    "summary": "",
-    "image": "https://cassette.sphdigital.com.sg/image/straitstimes/feb3aefea72ebd980c9064fe85c276720d4022c0fb0b4c79d30ab8585c835d23?t=og",
-    "published": "2026-12-27T12:40:00+00:00",
-    "source": "The Straits Times",
-    "tag": "Asia"
-   },
-   {
-    "title": "Bangladesh cop killed as Hasina faces arrest on return",
-    "url": "https://www.channelnewsasia.com/asia/bangladesh-sheikh-hasina-arrest-cop-killed-6738281",
-    "summary": "Sheikh Hasina, who faces a death sentence for crimes against humanity, said on Saturday (Dec 26) she was determined to return home, declaring that \"a death warrant does not frighten me\".",
-    "image": "https://dam.mediacorp.sg/image/upload/s--1FpE0VCe--/c_crop,h_449,w_799,x_1,y_1/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-01T025525Z_2_LYNXMPEMB026O_RTROPTP_3_SECURITY-MUNICH.JPG?itok=ollVnJDh",
-    "published": "2026-12-27T12:29:00+00:00",
+    "title": "Multiple people injured after car 'accident' in China's Hangzhou, local police say",
+    "url": "https://www.channelnewsasia.com/east-asia/hangzhou-china-car-accident-pedestrian-crossing-6739776",
+    "summary": "Videos circulating on social media showed a car ploughing through a busy pedestrian crossing in the eastern Chinese city of Hangzhou.",
+    "image": "https://dam.mediacorp.sg/image/upload/s--q-Gh8kBg--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/28/x-taipingjiezong.mp4_.00_00_02_12.still002.jpg?itok=-WtMuu1U",
+    "published": "2026-12-28T13:23:00+00:00",
     "source": "CNA Asia",
     "tag": "Asia"
    },
    {
-    "title": "3,900 stranded overnight at Hokkaido airport after heavy snowfall",
-    "url": "https://www.straitstimes.com/asia/east-asia/3900-stranded-overnight-at-hokkaido-airport-after-heavy-snowfall",
+    "title": "Philippines Reiterates Its Sabah Claim",
+    "url": "https://thediplomat.com/2026/12/philippines-reiterates-its-sabah-claim/",
+    "summary": "The Philippine government has reiterated its claim over some parts of Sabah, which prompted a rebuff from Malaysian authorities.",
+    "image": "https://images.thediplomat.com/v1/td-list-l-2/2026/12/thediplomat_2026-12-28-221112.jpg",
+    "published": "2026-12-28T13:01:00+00:00",
+    "source": "The Diplomat",
+    "tag": "Southeast Asia"
+   },
+   {
+    "title": "China ‘strongly condemns’ US strike on Cuba, urges immediate stop to military operations",
+    "url": "https://www.straitstimes.com/asia/east-asia/china-strongly-condemns-us-strike-on-cuba-urges-immediate-stop-to-military-operations",
     "summary": "",
-    "image": "https://cassette.sphdigital.com.sg/image/straitstimes/a7aaa960028de0a9996d06b86987600d36d3ee171ad7b7a51d33089df763c5bb?t=og",
-    "published": "2026-12-27T12:13:00+00:00",
+    "image": "https://cassette.sphdigital.com.sg/image/straitstimes/35983499f6d1fcde276736c5c6adc7ecdb00a48643d332026ed94850d30ca217?t=og",
+    "published": "2026-12-28T11:49:52+00:00",
     "source": "The Straits Times",
     "tag": "Asia"
    },
    {
-    "title": "Iran prioritises military spending as war squeezes finances",
-    "url": "https://www.straitstimes.com/asia/iran-prioritises-military-spending-as-war-squeezes-finances",
+    "title": "South Korean students spoke out on politics... The internet turned them into idols",
+    "url": "https://www.straitstimes.com/asia/east-asia/south-korean-students-spoke-out-on-politics-the-internet-turned-them-into-idols",
     "summary": "",
-    "image": "https://cassette.sphdigital.com.sg/image/straitstimes/9c06eb89c44f465a0d05b18282bde2741a9f0f82295faab568f28fb79e3d1428?t=og",
-    "published": "2026-12-27T11:53:55+00:00",
+    "image": "https://cassette.sphdigital.com.sg/image/straitstimes/e00f6f11bed1f433807480b6a6cd29ad89bad684b5ad2edadfb4efbb9e46bdbc?t=og",
+    "published": "2026-12-28T10:40:00+00:00",
     "source": "The Straits Times",
     "tag": "Asia"
    },
    {
-    "title": "India’s AI data centre boom hits a crossroads as officials urge states to weigh costs",
-    "url": "https://www.straitstimes.com/asia/south-asia/indias-ai-data-centre-boom-hits-a-crossroads-as-officials-urge-states-to-weigh-costs",
+    "title": "Death toll rises to 9 in heavy rain, snow in Indian-administered Kashmir",
+    "url": "https://www.straitstimes.com/asia/south-asia/death-toll-rises-to-9-in-heavy-rain-snow-in-indian-administered-kashmir",
     "summary": "",
-    "image": "https://cassette.sphdigital.com.sg/image/straitstimes/76ff78fd9565e3f78d987b0e6a7c6b2997245339847ca031f2d2d0dc9b11b70d?t=og",
-    "published": "2026-12-27T10:00:00+00:00",
+    "image": "https://cassette.sphdigital.com.sg/image/straitstimes/89ec67c85eeddd4b712998d93928cce133488168a709d9675c3dad1747c6e211?t=og",
+    "published": "2026-12-28T10:15:00+00:00",
     "source": "The Straits Times",
     "tag": "Asia"
    },
    {
-    "title": "Thailand faces 5.2 million shortfall on initial 2026 tourist target",
-    "url": "https://www.straitstimes.com/asia/se-asia/thailand-faces-5-2-million-shortfall-on-initial-2026-tourist-target",
+    "title": "China police say ‘multiple people injured’ after car ploughs through pedestrian crossing",
+    "url": "https://www.straitstimes.com/asia/east-asia/china-police-say-multiple-people-injured-after-car-ploughs-through-pedestrian-crossing",
     "summary": "",
-    "image": "https://cassette.sphdigital.com.sg/image/straitstimes/f89794097cf04f68bc6008b8ed9c9727d7f5a002456fecde04fe47ffc6cdd925?t=og",
-    "published": "2026-12-27T09:20:00+00:00",
+    "image": "https://cassette.sphdigital.com.sg/image/straitstimes/09b82010bbf94a91b66025a320f8773597b9ea507277a6c535a2e1f5e721a600?t=og",
+    "published": "2026-12-28T10:07:00+00:00",
     "source": "The Straits Times",
     "tag": "Asia"
    },
    {
-    "title": "Helicopter crash kills four in Nepal: Police",
-    "url": "https://www.channelnewsasia.com/asia/nepal-helicopter-crash-kills-four-6738201",
-    "summary": "The helicopter, operated by the private Simrik Air, was heading to a hydropower plant in Dolakha district from the capital Kathmandu when it crashed.",
-    "image": "https://dam.mediacorp.sg/image/upload/s--885ylmT4--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/27/simrik_air_facebook.jpg?itok=L7KYnUv0",
-    "published": "2026-12-27T08:50:00+00:00",
+    "title": "Thai court suspends 25 senators accused of vote rigging",
+    "url": "https://www.straitstimes.com/asia/se-asia/thai-court-suspends-25-senators-accused-of-vote-rigging-media",
+    "summary": "",
+    "image": "https://cassette.sphdigital.com.sg/image/straitstimes/d9bbb5435ed15c48b37843bc37a2b72503cb7e6fa645b0e8b80a7b096bf259a7?t=og",
+    "published": "2026-12-28T09:56:00+00:00",
+    "source": "The Straits Times",
+    "tag": "Asia"
+   },
+   {
+    "title": "Thai court suspends 25 senators in vote manipulation case",
+    "url": "https://www.straitstimes.com/asia/thai-court-suspends-25-senators-in-vote-manipulation-case",
+    "summary": "",
+    "image": "https://cassette.sphdigital.com.sg/image/straitstimes/3c366d8ce244f4fb72084cfa4809b1a76080ced417f3fcf43eec817b85c81228?t=og",
+    "published": "2026-12-28T09:51:40+00:00",
+    "source": "The Straits Times",
+    "tag": "Asia"
+   },
+   {
+    "title": "Malaysia’s king moves to end political crisis, orders status quo after audience with Anwar",
+    "url": "https://www.straitstimes.com/asia/se-asia/malaysias-king-moves-to-end-political-crisis-orders-status-quo-after-audience-with-anwar",
+    "summary": "",
+    "image": "https://cassette.sphdigital.com.sg/image/straitstimes/b09c31a4470bd76f86d80397259f586863c9e7eed87148f12469472709e04e6b?t=og",
+    "published": "2026-12-28T09:15:00+00:00",
+    "source": "The Straits Times",
+    "tag": "Asia"
+   },
+   {
+    "title": "Sheikh Hasina unlikely to attempt another return to Bangladesh until government changes, son says",
+    "url": "https://www.straitstimes.com/asia/south-asia/sheikh-hasina-unlikely-to-attempt-another-return-to-bangladesh-until-government-changes-son-says",
+    "summary": "",
+    "image": "https://cassette.sphdigital.com.sg/image/straitstimes/ac0474505f2cef4ef24258723d285c6961fb8eb61f5b31bf1a691b2f8f7178dc?t=og",
+    "published": "2026-12-28T08:54:03+00:00",
+    "source": "The Straits Times",
+    "tag": "Asia"
+   },
+   {
+    "title": "Putrajaya exploring monthly RTS Link travel passes for Malaysian daily commuters: Transport minister",
+    "url": "https://www.channelnewsasia.com/asia/malaysia-rts-link-concession-travel-pass-anthony-loke-6739271",
+    "summary": "Malaysia’s Transport Ministry is preparing a Cabinet paper on the proposed mechanism for the passes following public feedback over the recently announced fares for the Johor Bahru–Singapore Rapid Transit System (RTS) Link, said Anthony…",
+    "image": "https://dam.mediacorp.sg/image/upload/s--YeYg86GQ--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/08/18/dsc_7835_copy.jpg?itok=QjOU1THS",
+    "published": "2026-12-28T07:41:53+00:00",
     "source": "CNA Asia",
     "tag": "Asia"
    },
    {
-    "title": "BN to remain in Anwar’s unity government, says Zahid after meeting with Malaysian king",
-    "url": "https://www.channelnewsasia.com/asia/malaysia-umno-ahmad-zahid-hamidi-sultan-ibrahim-6738121",
-    "summary": "Barisan Nasional chairman Ahmad Zahid Hamidi said that the officeholders from his coalition will all retain their respective portfolios.",
-    "image": "https://dam.mediacorp.sg/image/upload/s--_9p9VCj5--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/27/983931760_1722160775947830_5736062945972616610_n.jpg?itok=cX2_xff6",
-    "published": "2026-12-27T06:08:00+00:00",
+    "title": "Malaysia’s king says 'status quo' for government until PM advises on parliament dissolution",
+    "url": "https://www.channelnewsasia.com/asia/malaysia-anwar-ibrahim-sultan-ibrahim-ge16-barisan-nasional-6738871",
+    "summary": "The king’s statement made no mention of a deadline for Malaysia’s next general election, contrary to what Barisan Nasional chairman Ahmad Zahid Hamidi had claimed the previous day.",
+    "image": "https://dam.mediacorp.sg/image/upload/s--ggvrYKIZ--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/28/981281518_4660396500867834_6303584689683383614_n.jpeg?itok=MhS9iemP",
+    "published": "2026-12-28T07:27:00+00:00",
     "source": "CNA Asia",
     "tag": "Asia"
    },
    {
-    "title": "‘Too much trouble’: Why Japan is walking away from its new year traditions",
-    "url": "https://www.channelnewsasia.com/east-asia/japan-new-year-traditions-rising-costs-6738056",
-    "summary": "From handwritten greetings to boozy office parties, some of Japan’s most familiar year-end rituals are losing their appeal as people reconsider the time and money they spend fulfilling social obligations.",
-    "image": "https://dam.mediacorp.sg/image/upload/s--7WkOM9OP--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/27/afp-20261226-e3er9dp-v1-highres-japanweather.jpg?itok=wcrgJhpe",
-    "published": "2026-12-27T03:52:03+00:00",
+    "title": "Ousted PM Hasina says Bangladesh barred her entry as clashes kill seven",
+    "url": "https://www.channelnewsasia.com/asia/bangladesh-ousted-prime-minister-hasina-reaches-india-border-6739011",
+    "summary": "Bangladesh's ousted Prime Minister Sheikh Hasina smiled and waved to reporters as she stepped out of a car at the Benapole Land Port, and was dressed in a trademark green, handwoven sari, with its loose end draped over her head.",
+    "image": "https://dam.mediacorp.sg/image/upload/s--AF7czIVy--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-28T055542Z_1_LYNXMPEMBR0A4_RTROPTP_3_BANGLADESH-POLITICS-HASINA.JPG?itok=U4kfdjZ9",
+    "published": "2026-12-28T06:26:00+00:00",
     "source": "CNA Asia",
     "tag": "Asia"
    },
    {
-    "title": "Indian border traders fear disruption from ousted Bangladesh PM Hasina’s promised return",
-    "url": "https://www.channelnewsasia.com/asia/bangladesh-india-exile-return-sheikh-hasina-6738011",
-    "summary": "Sheikh Hasina has lived in exile in India since fleeing in a helicopter in August 2024 as crowds of protesters stormed her palace.",
-    "image": "https://dam.mediacorp.sg/image/upload/s--SIj2-HyB--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/27/afp-20261226-e3ev9b7-v1-highres-bangladeshindiapoliticsunresthasina.jpg?itok=v_gINRJe",
-    "published": "2026-12-27T02:32:13+00:00",
+    "title": "Hundreds gather in Indian city ahead of Hasina's planned return to Bangladesh",
+    "url": "https://www.channelnewsasia.com/asia/sheikh-hasina-planned-return-bangladesh-india-6738931",
+    "summary": "Fakir Mohammad Shahin, an Awami League activist, said that her supporters were willing to lay down their lives for the sake of their \"motherland\".",
+    "image": "https://dam.mediacorp.sg/image/upload/s--lYrs_Rmx--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-28T054932Z_4_LYNXMPEMBR04E_RTROPTP_3_BANGLADESH-POLITICS-HASINA.JPG?itok=uvK79jvJ",
+    "published": "2026-12-28T04:10:00+00:00",
     "source": "CNA Asia",
     "tag": "Asia"
    },
    {
-    "title": "Despite UNESCO nod, Indonesia’s tempe artisans are struggling to break even",
-    "url": "https://www.channelnewsasia.com/asia/indonesia-tempeh-food-producers-unesco-soybean-prices-6725341",
-    "summary": "Indonesia’s producers of tempe – one of the country’s most ubiquitous foods – are struggling to keep afloat amid rising soybean prices, a weakening rupiah and urban development pressures.",
-    "image": "https://dam.mediacorp.sg/image/upload/s--pmOT82nZ--/c_crop,h_1125,w_2000,x_0,y_156/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/21/dsc_4644.jpg?itok=DvnW28aZ",
-    "published": "2026-12-26T22:00:00+00:00",
+    "title": "Japanese education minister resigns over fundraising scandal",
+    "url": "https://www.channelnewsasia.com/east-asia/japanese-education-minister-resigns-fundraising-scandal-6738926",
+    "summary": "",
+    "image": "https://dam.mediacorp.sg/image/upload/s--70Ii5GE1--/c_crop,h_449,w_799,x_1,y_4/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-28T012617Z_2_LYNXMPEMBR011_RTROPTP_3_JAPAN-POLITICS.JPG?itok=OBN_8VFd",
+    "published": "2026-12-28T02:14:13+00:00",
     "source": "CNA Asia",
     "tag": "Asia"
    },
    {
-    "title": "Thousands protest in Bangladesh as ousted former Prime Minister Hasina plans return from exile",
-    "url": "https://www.channelnewsasia.com/asia/bangladesh-protest-thousands-hasina-returns-exile-6737521",
-    "summary": "Hasina said she would not be deterred by a death warrant, but the government has dismissed her plan as political theatre.",
-    "image": "https://dam.mediacorp.sg/image/upload/s--ObvPxJf7--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-26T150148Z_2_LYNXMPEMBP05K_RTROPTP_3_BANGLADESH-POLITICS-HASINA.JPG?itok=GLCVxMK1",
-    "published": "2026-12-26T10:03:00+00:00",
+    "title": "High rewards, shifting tactics: Malaysia battles increasingly brazen cable thieves",
+    "url": "https://www.channelnewsasia.com/asia/malaysia-cable-theft-copper-prices-penalties-enforcement-traceability-6736021",
+    "summary": "While businesses need to beef up cable protection, industry players also urge stricter penalties, stronger enforcement and improved traceability of scrap metal transactions.",
+    "image": "https://dam.mediacorp.sg/image/upload/s--10GpUHDn--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/17/fdz_0434.jpg?itok=vRewFRNs",
+    "published": "2026-12-27T22:00:00+00:00",
     "source": "CNA Asia",
     "tag": "Asia"
    },
@@ -473,80 +518,179 @@
     "published": "2026-12-23T18:10:00+00:00",
     "source": "The Diplomat",
     "tag": "Southeast Asia"
-   },
-   {
-    "title": "The Hollow Landslide: Sarawak and the Election Before the Election",
-    "url": "https://thediplomat.com/2026/12/the-hollow-landslide-sarawak-and-the-election-before-the-election/",
-    "summary": "GPS took 77 of 82 seats with the votes of about a quarter of the electorate. By polling day, much of the contest had already played out within the coalition.",
-    "image": "https://images.thediplomat.com/v1/td-list-l-2/2026/12/thediplomat_2026-12-24-000934.jpg",
-    "published": "2026-12-23T15:09:00+00:00",
-    "source": "The Diplomat",
-    "tag": "Southeast Asia"
    }
   ],
   "world": [
+   {
+    "title": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
+    "url": "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss",
+    "summary": "Manchester United expected to dominate the transfer window, but Real Madrid, Barcelona and Arsenal are also on the move.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-05-14T212848Z_1549311046_UP1EM5E1NNY96_RTRMADP_3_SOCCER-SPAIN-RMA-OVI-1798473013.jpg?resize=1920%2C1440",
+    "published": "2026-12-28T20:42:01+00:00",
+    "source": "Al Jazeera",
+    "tag": "Politics"
+   },
+   {
+    "title": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
+    "url": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
+    "summary": "Ousted prime minister seeks to return despite facing death sentence at home.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798486778.jpg?resize=1920%2C1080&quality=80",
+    "published": "2026-12-28T20:28:14+00:00",
+    "source": "Al Jazeera",
+    "tag": "Politics"
+   },
+   {
+    "title": "Six injured in ‘targeted’ attack at a Sikh temple in California",
+    "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
+    "summary": "Authorities in French Camp describe the shooting incident as isolated, with no ongoing threat to public safety.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26362585131614-1798485430.jpg?resize=1920%2C1440",
+    "published": "2026-12-28T20:28:00+00:00",
+    "source": "Al Jazeera",
+    "tag": "Politics"
+   },
+   {
+    "title": "Yemeni army commander leading troops against Houthis killed in Taiz",
+    "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss",
+    "summary": "Major-General Hamdi Shukri was described as 'leading the battle to break the siege of Taiz' by the Yemeni presidency.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b32b94ebf9b5-1798486350.jpg?resize=1920%2C1440",
+    "published": "2026-12-28T20:23:58+00:00",
+    "source": "Al Jazeera",
+    "tag": "Politics"
+   },
+   {
+    "title": "Experts say US strike on Cuba violates domestic and international law",
+    "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
+    "summary": "Congressional Democrats vow action as international law experts call on the international community to condemn.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b32aedada38a-1798483674.jpg?resize=1920%2C1440",
+    "published": "2026-12-28T20:02:11+00:00",
+    "source": "Al Jazeera",
+    "tag": "Politics"
+   },
+   {
+    "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
+    "summary": "Sudan has declared Ethiopia an aggressor state, accusing it of facilitating cross-border RSF attacks.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798487817.jpg?resize=1920%2C1080&quality=80",
+    "published": "2026-12-28T19:57:42+00:00",
+    "source": "Al Jazeera",
+    "tag": "Politics"
+   },
+   {
+    "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
+    "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
+    "summary": "The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261211__E27N3ZZ__v1__HighRes__ThailandPolitics-1796960335_eb2cf7-1796960450.jpg?resize=1200%2C630&quality=80",
+    "published": "2026-12-28T18:41:07+00:00",
+    "source": "Al Jazeera",
+    "tag": "Politics"
+   },
+   {
+    "title": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
+    "summary": "Cuba’s foreign minister Bruno Rodriguez says the country’s leaders will not leave the island after a US air strike.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798483195.jpg?resize=1920%2C1078&quality=80",
+    "published": "2026-12-28T18:40:56+00:00",
+    "source": "Al Jazeera",
+    "tag": "Politics"
+   },
+   {
+    "title": "'Fireball' meteor shower to end the year and start 2027",
+    "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
+    "summary": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44c3/live/94fb85f0-ee67-11f1-99a1-253766e7ad8b.jpg",
+    "published": "2026-12-28T14:16:14+00:00",
+    "source": "BBC Science",
+    "tag": "Breakthrough"
+   },
+   {
+    "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+    "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+    "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg",
+    "published": "2026-12-28T10:58:53+00:00",
+    "source": "BBC News",
+    "tag": "Politics"
+   },
+   {
+    "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+    "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+    "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a3c/live/01c56390-f48f-11f1-95e4-7551c3b45a6e.jpg",
+    "published": "2026-12-28T09:25:52+00:00",
+    "source": "BBC Business",
+    "tag": "Economy"
+   },
+   {
+    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+    "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+    "published": "2026-12-28T08:29:23+00:00",
+    "source": "BBC News",
+    "tag": "Politics"
+   },
+   {
+    "title": "Japan executes man who stabbed 19 people in a care home",
+    "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+    "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0355/live/ddbfed10-0287-11f2-a653-03741b38f2e3.jpg",
+    "published": "2026-12-28T07:15:27+00:00",
+    "source": "BBC News",
+    "tag": "Politics"
+   },
+   {
+    "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+    "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+    "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
+    "published": "2026-12-28T03:37:58+00:00",
+    "source": "BBC News",
+    "tag": "Politics"
+   },
    {
     "title": "Serbia's student-led movement declares victory in presidential election",
     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
     "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
-    "published": "2026-12-27T21:08:48+00:00",
+    "published": "2026-12-28T03:10:33+00:00",
     "source": "BBC News",
     "tag": "Politics"
    },
    {
-    "title": "Serbia’s student-backed Saicic projected to win presidential election",
-    "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
-    "summary": "Victory would cement gains by Serbia’s student-led movement, which defeated Aleksandar Vucic’s party in October.",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-27T200423Z_491332687_RC2KGPALFIIN_RTRMADP_3_SERBIA-ELECTION-PRESIDENT-1798402261.jpg?resize=1920%2C1440",
-    "published": "2026-12-27T20:50:19+00:00",
-    "source": "Al Jazeera",
+    "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+    "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+    "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98f8/live/600bcfa0-0251-11f2-857b-116d6e26972c.jpg",
+    "published": "2026-12-28T01:13:42+00:00",
+    "source": "BBC News",
     "tag": "Politics"
    },
    {
-    "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
-    "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
-    "summary": "The president claims Somali immigrants send stolen welfare funds to armed groups back home, without providing evidence.",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2023-02-27T030105Z_359168_RC28SY9Y5TFD_RTRMADP_3_CLIMATE-CHANGE-KENYA-SOMALIA-1798402820.jpg?resize=1920%2C1440",
-    "published": "2026-12-27T20:45:19+00:00",
-    "source": "Al Jazeera",
+    "title": "Indian courts have more than 50 million pending cases - can AI help?",
+    "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+    "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5028/live/08dc2880-ec79-11f1-b727-2d378a913087.jpg",
+    "published": "2026-12-28T00:20:31+00:00",
+    "source": "BBC Technology",
+    "tag": "Breakthrough"
+   },
+   {
+    "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+    "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+    "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg",
+    "published": "2026-12-27T23:05:52+00:00",
+    "source": "BBC News",
     "tag": "Politics"
    },
    {
-    "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
-    "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
-    "summary": "Fighting has continued to intensify in the besieged city, as officials call for stricter protection.",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b316758c0ef-1798399832.jpg?resize=1920%2C1440",
-    "published": "2026-12-27T20:37:26+00:00",
-    "source": "Al Jazeera",
-    "tag": "Politics"
-   },
-   {
-    "title": "Can Iraq’s PM bring armed factions under government control?",
-    "url": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
-    "summary": "He has pledged to end their activities within six months.",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798397570.jpg?resize=1920%2C1080&quality=80",
-    "published": "2026-12-27T19:53:49+00:00",
-    "source": "Al Jazeera",
-    "tag": "Politics"
-   },
-   {
-    "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
-    "summary": "Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25.",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798399625.jpg?resize=1920%2C1080&quality=80",
-    "published": "2026-12-27T19:27:35+00:00",
-    "source": "Al Jazeera",
-    "tag": "Politics"
-   },
-   {
-    "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
-    "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
-    "summary": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3150d8c7bc-1798394072.jpg?resize=1920%2C1440",
-    "published": "2026-12-27T19:20:39+00:00",
-    "source": "Al Jazeera",
-    "tag": "Politics"
+    "title": "US northeast braces for another powerful winter storm",
+    "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+    "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78dc/live/c4598b20-0218-11f2-bd56-651598cca0c5.jpg",
+    "published": "2026-12-27T22:04:40+00:00",
+    "source": "BBC Science",
+    "tag": "Breakthrough"
    },
    {
     "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
@@ -556,114 +700,6 @@
     "published": "2026-12-27T19:16:26+00:00",
     "source": "BBC Business",
     "tag": "Economy"
-   },
-   {
-    "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
-    "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
-    "summary": "Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry.",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2311909862-1798394451.jpg?resize=1200%2C675",
-    "published": "2026-12-27T19:04:23+00:00",
-    "source": "Al Jazeera",
-    "tag": "Politics"
-   },
-   {
-    "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
-    "summary": "Rival protesters have mobilised in Bangladesh as Sheikh Hasina plans to return from exile in India.",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798397149.jpg?resize=1920%2C1077&quality=80",
-    "published": "2026-12-27T18:46:51+00:00",
-    "source": "Al Jazeera",
-    "tag": "Politics"
-   },
-   {
-    "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-    "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-    "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
-    "published": "2026-12-27T18:18:37+00:00",
-    "source": "BBC News",
-    "tag": "Politics"
-   },
-   {
-    "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-    "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
-    "published": "2026-12-27T17:51:10+00:00",
-    "source": "BBC News",
-    "tag": "Politics"
-   },
-   {
-    "title": "US northeast braces for another powerful winter storm",
-    "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
-    "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78dc/live/c4598b20-0218-11f2-bd56-651598cca0c5.jpg",
-    "published": "2026-12-27T17:48:06+00:00",
-    "source": "BBC Science",
-    "tag": "Breakthrough"
-   },
-   {
-    "title": "Historic Paris BHV department store closes after 170 years",
-    "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-    "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/797d/live/de2d4030-020b-11f2-8513-c3d68b3d46ba.jpg",
-    "published": "2026-12-27T16:09:39+00:00",
-    "source": "BBC News",
-    "tag": "Politics"
-   },
-   {
-    "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-    "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-    "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
-    "published": "2026-12-27T15:37:15+00:00",
-    "source": "BBC News",
-    "tag": "Politics"
-   },
-   {
-    "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-    "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-    "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
-    "published": "2026-12-27T13:34:38+00:00",
-    "source": "BBC News",
-    "tag": "Politics"
-   },
-   {
-    "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-    "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-    "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
-    "published": "2026-12-27T09:13:58+00:00",
-    "source": "BBC News",
-    "tag": "Politics"
-   },
-   {
-    "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-    "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-    "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
-    "published": "2026-12-27T08:33:11+00:00",
-    "source": "BBC News",
-    "tag": "Politics"
-   },
-   {
-    "title": "Record rush to court before no-fault evictions ended",
-    "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
-    "summary": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1609/live/761b3f00-f8a7-11f1-94a5-a7bbb50a8a75.jpg",
-    "published": "2026-12-27T08:03:38+00:00",
-    "source": "BBC Business",
-    "tag": "Economy"
-   },
-   {
-    "title": "Can putting away digital screens make for a happier life?",
-    "url": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&at_campaign=rss",
-    "summary": "Many UK adults spend more than four hours online a day - should we do something else with that time?",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d28/live/78c0ad80-fbbd-11f1-9370-d5018922a27d.jpg",
-    "published": "2026-12-27T06:38:24+00:00",
-    "source": "BBC Science",
-    "tag": "Breakthrough"
    }
   ]
  },
@@ -677,7 +713,7 @@
  },
  "status": {
   "The Age": "ok",
-  "The Age (Melbourne mentions)": "no stories",
+  "The Age (Melbourne mentions)": "ok",
   "ABC News": "ok",
   "Khmer Times": "ok (backup)",
   "CamboJA News": "ok",
